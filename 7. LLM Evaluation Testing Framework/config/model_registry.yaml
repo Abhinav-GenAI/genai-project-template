@@ -1,0 +1,14 @@
+models:
+  gpt-4:
+    provider: "openai"
+    api_key_env: "OPENAI_API_KEY"
+    max_tokens: 4096
+    
+  claude-3:
+    provider: "anthropic"
+    api_key_env: "ANTHROPIC_API_KEY"
+    max_tokens: 4096
+    
+  llama-2-7b:
+    provider: "local"
+    model_path: "./models/llama-2-7b"

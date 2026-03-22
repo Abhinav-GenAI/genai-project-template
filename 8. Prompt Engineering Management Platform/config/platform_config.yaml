@@ -1,0 +1,12 @@
+platform:
+  name: "Prompt Management Platform"
+  version: "1.0.0"
+  host: "0.0.0.0"
+  port: 8000
+  secret_key: "your-secret-key-here"
+  
+features:
+  versioning: true
+  ab_testing: true
+  auto_optimization: true
+  team_collaboration: true

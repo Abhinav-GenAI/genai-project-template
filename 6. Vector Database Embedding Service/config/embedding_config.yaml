@@ -1,0 +1,14 @@
+embedding:
+  default_model: "sentence-transformers/all-MiniLM-L6-v2"
+  dimension: 384
+  batch_size: 32
+  device: "cuda" # or "cpu"
+  normalize: true
+
+models:
+  - name: "all-MiniLM-L6-v2"
+    path: "sentence-transformers/all-MiniLM-L6-v2"
+    dimension: 384
+  - name: "text-embedding-3-small"
+    provider: "openai"
+    dimension: 1536

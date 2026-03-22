@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  vector-db:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    environment:
+      - CUDA_VISIBLE_DEVICES=0

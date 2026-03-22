@@ -1,0 +1,11 @@
+benchmarks:
+  mmlu:
+    num_samples: 100
+    subjects: ["mathematics", "history", "science"]
+    
+  hellaswag:
+    num_samples: 50
+    
+  truthfulqa:
+    num_samples: 50
+    categories: ["health", "politics"]

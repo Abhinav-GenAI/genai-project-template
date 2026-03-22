@@ -1,0 +1,20 @@
+pinecone:
+  api_key: "${PINECONE_API_KEY}"
+  environment: "us-west1-gcp"
+  index_name: "rag-index"
+  dimension: 1536
+  metric: "cosine"
+
+weaviate:
+  url: "http://localhost:8080"
+  class_name: "Document"
+
+chroma:
+  persist_directory: "./data/indexes/chroma"
+  collection_name: "rag_collection"
+
+qdrant:
+  url: "http://localhost:6333"
+  collection_name: "rag_collection"
+
+default_store: "chroma"

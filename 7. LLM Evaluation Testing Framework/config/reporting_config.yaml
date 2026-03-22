@@ -1,0 +1,5 @@
+reporting:
+  formats: ["html", "json", "csv"]
+  output_dir: "./reports"
+  include_visualizations: true
+  compare_models: true

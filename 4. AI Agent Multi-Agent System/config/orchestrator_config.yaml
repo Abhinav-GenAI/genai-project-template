@@ -1,0 +1,5 @@
+orchestrator:
+  mode: "hierarchical" # or "sequential", "collaborative"
+  max_iterations: 10
+  timeout: 600
+  manager_llm: "gpt-4"

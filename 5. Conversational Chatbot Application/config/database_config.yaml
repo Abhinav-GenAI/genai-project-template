@@ -1,0 +1,5 @@
+database:
+  url: "sqlite:///./data/chatbot.db" # or postgresql://user:password@localhost/dbname
+  pool_size: 5
+  max_overflow: 10
+  echo: false

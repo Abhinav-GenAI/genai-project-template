@@ -1,0 +1,10 @@
+dataset:
+  name: "timdettmers/openassistant-guanaco"
+  train_split: "train"
+  validation_split: "test"
+  text_column: "text"
+
+processing:
+  max_length: 512
+  truncation: true
+  padding: "max_length"

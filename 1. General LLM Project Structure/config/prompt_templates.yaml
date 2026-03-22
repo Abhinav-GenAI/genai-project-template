@@ -1,0 +1,7 @@
+summarization:
+  system: "You are a helpful assistant that summarizes text."
+  user: "Please summarize the following text:\n\n{text}"
+
+classification:
+  system: "You are an expert classifier."
+  user: "Classify the following text into one of these categories: {categories}.\n\nText: {text}"

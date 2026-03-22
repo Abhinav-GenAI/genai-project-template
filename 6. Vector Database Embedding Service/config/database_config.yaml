@@ -1,0 +1,11 @@
+database:
+  type: "faiss" # or "pinecone", "weaviate", "qdrant"
+  
+  faiss:
+    index_type: "IVF"
+    nlist: 100
+    nprobe: 10
+  
+  pinecone:
+    api_key_env: "PINECONE_API_KEY"
+    environment: "us-west1-gcp"

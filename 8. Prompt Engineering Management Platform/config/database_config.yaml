@@ -1,0 +1,3 @@
+database:
+  url: "postgresql://user:password@localhost/prompts_db"
+  pool_size: 5

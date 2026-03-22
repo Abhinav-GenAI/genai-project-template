@@ -1,0 +1,13 @@
+tools:
+  web_search:
+    provider: "serper"
+    api_key_env: "SERPER_API_KEY"
+    search_url: "https://google.serper.dev/search"
+
+  calculator:
+    enabled: true
+
+  code_executor:
+    enabled: true
+    timeout: 30
+    sandbox: true

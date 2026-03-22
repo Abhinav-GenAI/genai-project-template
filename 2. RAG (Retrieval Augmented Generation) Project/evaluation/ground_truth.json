@@ -1,0 +1,10 @@
+[
+    {
+        "question": "What is RAG?",
+        "answer": "Retrieval Augmented Generation is a technique..."
+    },
+    {
+        "question": "How does vector search work?",
+        "answer": "Vector search finds similar items by comparing embeddings..."
+    }
+]

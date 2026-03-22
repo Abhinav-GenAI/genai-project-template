@@ -1,0 +1,14 @@
+search_type: "hybrid" # similarity, mmr, hybrid
+k: 5 # Number of documents to retrieve
+
+hybrid:
+  alpha: 0.5 # Weight for dense vs sparse search (0.5 = equal weight)
+
+reranker:
+  enabled: true
+  model: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  top_n: 3
+
+query_expansion:
+  enabled: true
+  method: "multi_query" # multi_query, rewrite

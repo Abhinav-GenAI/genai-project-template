@@ -1,0 +1,11 @@
+app:
+  name: "RAG Pipeline API"
+  version: "0.1.0"
+  host: "0.0.0.0"
+  port: 8000
+  debug: true
+
+ingestion:
+  chunk_size: 1000
+  chunk_overlap: 200
+  separators: ["\n\n", "\n", " ", ""]
